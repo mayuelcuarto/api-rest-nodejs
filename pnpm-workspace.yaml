@@ -3,4 +3,4 @@ overrides:
   brace-expansion: '>=5.0.12'
   tmp: '>=0.2.7'
   proxy-addr: '>=2.0.8'
-  minimatch: '>=11.0.1'
+  minimatch: '>=11.0.7'
